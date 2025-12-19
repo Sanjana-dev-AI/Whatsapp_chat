@@ -1,0 +1,130 @@
+body{
+  margin-left:20px
+}
+
+.chat{
+  background-color:aliceblue;
+  padding:20px;
+  border-radius:16px;
+  display: inline-block;
+}
+.msg{
+   background-color:dodgerblue;
+   color:white;
+}
+.msg{
+  background-color: dodgerblue;
+  color: white;
+  margin-left: 40px;   /* logo ke baad se message start */
+  padding: 8px 12px;
+  border-radius: 8px;
+  display: inline-block;
+}
+button {
+  background-color: #25d366;   /* WhatsApp green */
+  color: white;                /* text white */
+  border: none;                /* no border */
+  padding: 10px 20px;          /* top/bottom, left/right */
+  font-size: 16px;             /* readable font */
+  font-weight: bold;           /* bold text */
+  border-radius: 25px;         /* rounded pill shape */
+  cursor: pointer;             /* pointer on hover */
+  transition: background 0.3s; /* smooth hover effect */
+   
+ 
+}
+
+.msg1 {
+  display: flex;
+  gap: 10px;          /* buttons ke beech space */
+  align-items: center;
+}
+
+/* hover effect */
+button:hover {
+  background-color: #1ebe5a;   /* slightly darker green */
+}
+
+
+.edit-btn {
+  background: transparent;
+  border: none;
+  color: #075e54;   /* WhatsApp dark green */
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.edit-btn:hover {
+  color: #128c7e; /* WhatsApp hover green */
+}
+
+/* overall page setup */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #ece5dd; /* WhatsApp background */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  height: 100vh;
+}
+
+.main {
+  margin-top:30px;
+  width: 360px;             /* mobile width */
+  max-height: 90vh;         /* viewport height */
+  background-color: #ffffff; /* inner chat area background */
+  border-radius: 15px;
+  padding: 10px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;         /* scrollable if chats overflow */
+  scroll-behavior: smooth;
+  border:5px black;
+}
+
+
+
+
+
+
+
+
+/* timestamp inside message */
+.timestamp {
+  font-size: 10px;
+  color: gray;
+  text-align: right;
+  margin-top: 2px;
+}
+
+
+
+button:hover {
+  background-color: #128c7e;
+}
+textarea {
+  caret-color: black;   /* cursor visible */
+  font-size: 16px;
+}
+
+
+
+.delete-btn {
+  background-color: red;
+  border: none;
+  color:rgb(244, 226, 226);   /* WhatsApp dark green */
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 14px;
+ 
+}
+
+.delete-btn:hover {
+  color:rgb(172, 98, 98); /* WhatsApp hover green */
+}
+
+

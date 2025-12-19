@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chats</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div class="main">
+  <center>
+    <h3>All chats!</h3>
+
+    <form method="GET" action="/chats/new">
+      <button>new chat</button>
+    </form>
+    <br>
+
+    <% for (let chat of chats) { %>
+      <div class="chat">
+        <!-- FROM -->
+        <p>
+          <span style="
+            display:inline-block;
+            width:30px;
+            height:30px;
+            border-radius:50%;
+            background:#4CAF50;
+            color:white;
+            text-align:center;
+            line-height:30px;
+            font-weight:bold;
+            margin-right:8px;
+          ">
+            <%= chat.from.charAt(0).toUpperCase() %>
+          </span>
+          From: <%= chat.from %>
+        </p>
+
+        <!-- MESSAGE + ACTIONS -->
+        <div class="msg">
+          <p><%= chat.msg %></p>
+
+          <div class="msg-actions">
+            <form method="GET" action="/chats/<%= chat._id %>/edit" style="display:inline-block;">
+              <button>Edit</button>
+            </form>
+
+            <form method="POST" action="/chats/<%= chat._id %>?_method=DELETE" style="display:inline-block;">
+              <button class="delete-btn">Delete</button>
+            </form>
+          </div>
+        </div>
+
+        <!-- TO -->
+        <p>
+          <span style="
+            display:inline-block;
+            width:30px;
+            height:30px;
+            border-radius:50%;
+            background:#FF9800;
+            color:white;
+            text-align:center;
+            line-height:30px;
+            font-weight:bold;
+            margin-right:8px;
+          ">
+            <%= chat.to.charAt(0).toUpperCase() %>
+          </span>
+          Received by <%= chat.to %>
+        </p>
+
+        <!-- TIMESTAMP -->
+        <span class="timestamp">
+          <%= chat.created_at.toLocaleString('en-IN', { dateStyle: 'short', timeStyle: 'short' }) %>
+        </span>
+
+        <hr>
+      </div>
+      <br><br>
+    <% } %>
+
+    <div id="bottom"></div>
+
+  </center>
+</div>
+
+<script>
+  window.addEventListener("DOMContentLoaded", () => {
+    // page open hote hi top pe rahe
+    window.scrollTo(0, 0);
+  });
+</script>
+
+</body>
+</html>

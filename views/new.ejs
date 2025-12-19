@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>New Chat</title>
+  <link rel="stylesheet" href="/css/newchat.css">
+
+</head>
+<body>
+
+ 
+
+  <form action="/chats" method="POST">
+     <h2>Create New Chat</h2>
+    <input type="text" name="from" placeholder="From" required>
+    <br><br>
+
+    <input type="text" name="to" placeholder="To" required>
+    <br><br>
+
+    <textarea 
+  id="new-msg"
+  name="msg"
+  autofocus
+  placeholder="Type message..."
+></textarea>
+
+<script>
+  const t = document.getElementById("new-msg");
+  if (t) {
+    t.focus();
+  }
+</script>
+
+
+
+    <button type="submit">Send</button>
+  </form>
+
+
+</body>
+</html>

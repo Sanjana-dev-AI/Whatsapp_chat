@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Edit Chat</title>
+  <link rel="stylesheet" href="/css/style.css">
+
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+      background: #ece5dd;
+    }
+
+    .edit-container {
+      width: 360px;
+      background: #fff;
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    h2 {
+      color: #075e54;
+      text-align: center;
+      margin-bottom: 15px;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 10px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+      box-sizing: border-box;
+    }
+
+    textarea {
+      min-height: 100px;
+      resize: none; /* WhatsApp feel */
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 25px;
+      background: #25d366;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #1ebe5a;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="edit-container">
+  <h2>Edit Chat</h2>
+
+  <form action="/chats/<%= chat._id %>?_method=PUT" method="POST">
+    <input type="text" name="from" value="<%= chat.from %>" required>
+    <input type="text" name="to" value="<%= chat.to %>" required>
+
+   <textarea id="msg" name="msg"><%= chat.msg %></textarea>
+
+
+
+    <button type="submit">Save Changes</button>
+  </form>
+</div>
+
+<!-- ✅ PERFECT CURSOR HANDLING -->
+<script>
+  window.onload = function () {
+    const t = document.getElementById("msg");
+    if (t) {
+      t.focus();
+      t.selectionStart = t.selectionEnd = t.value.length;
+    }
+  };
+</script>
+
+
+
+</body>
+</html>
