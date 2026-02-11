@@ -4,9 +4,9 @@
 
 *(Add screenshots here once the app is running)*
 
-- Home Page: ![Home]("C:\Users\rajak\OneDrive\Desktop\Pictures\Screenshots\Screenshot 2026-02-10 215044.png")
-- New Chat Form: ![New Chat]("C:\Users\rajak\OneDrive\Desktop\Pictures\Screenshots\Screenshot 2026-02-10 215313.png")
-- Edit Chat: ![Edit]("C:\Users\rajak\OneDrive\Desktop\Pictures\Screenshots\Screenshot 2026-02-10 215107.png")
+- Home Page: ![Home](./screenshots/home.png)
+- New Chat Form: ![New Chat](./screenshots/newchat.png)
+- Edit Chat: ![Edit](./screenshots/edit.png)
 
 
 =======
