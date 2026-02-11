@@ -4,9 +4,9 @@
 
 *(Add screenshots here once the app is running)*
 
-- Home Page: ![Home](./screenshots/home.png)
-- New Chat Form: ![New Chat](./screenshots/newchat.png)
-- Edit Chat: ![Edit](./screenshots/edit.png)
+- Home Page: <img src="./screenshots/home.png" alt="Home" width="400" height="300">
+- New Chat Form: <img src="./screenshots/newchat.png" alt="New Chat" width="400" height="300">
+- Edit Chat: <img src="./screenshots/edit.png" alt="Edit" width="400" height="300">
 
 
 =======
