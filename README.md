@@ -4,9 +4,9 @@
 
 *(Add screenshots here once the app is running)*
 
-- Home Page: <img src="./screenshots/home.png" alt="Home" width="400" height="300">
-- New Chat Form: <img src="./screenshots/newchat.png" alt="New Chat" width="400" height="300">
-- Edit Chat: <img src="./screenshots/edit.png" alt="Edit" width="400" height="300">
+- <div style="text-align: center;">Home Page: <img src="./screenshots/home.png" alt="Home" width="400" height="500"></div>
+- <div style="text-align: center;">New Chat Form: <img src="./screenshots/newchat.png" alt="New Chat" width="400" height="500"></div>
+- <div style="text-align: center;">Edit Chat: <img src="./screenshots/edit.png" alt="Edit" width="400" height="500"></div>
 
 
 =======
