@@ -4,13 +4,11 @@
 
 *(Add screenshots here once the app is running)*
 
-- <div style="text-align: center;">Home Page: <img src="./screenshots/home.png" alt="Home" width="400" height="500"></div>
-- <div style="text-align: center;">New Chat Form: <img src="./screenshots/newchat.png" alt="New Chat" width="400" height="500"></div>
-- <div style="text-align: center;">Edit Chat: <img src="./screenshots/edit.png" alt="Edit" width="400" height="500"></div>
+- <div style="text-align: center;"><strong>Home Page:</strong><br><img src="./screenshots/home.png" alt="Home" width="400" height="500"></div>
+- <div style="text-align: center;"><strong>New Chat Form:</strong><br><img src="./screenshots/newchat.png" alt="New Chat" width="400" height="500"></div>
+- <div style="text-align: center;"><strong>Edit Chat:</strong><br><img src="./screenshots/edit.png" alt="Edit" width="400" height="500"></div>
 
-
-=======
-
+======
 ## ✨ Features
 
 - 📱 **Mobile-First Design**: Responsive UI mimicking WhatsApp's interface.
@@ -104,4 +102,3 @@ This project is licensed under the ISC License - see the [LICENSE](LICENSE) file
 
 ⭐ If you like this project, give it a star!
 =======
-
